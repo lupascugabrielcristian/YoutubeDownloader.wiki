@@ -1,0 +1,17 @@
+Welcome to the YoutubeDownloader wiki!
+
+The purpose of the app is to download an entire playlist as mp3 format files, with a single command.
+
+You need to have installed pyhton3.3. Might work with python3.*
+You need to have ffmpeg library for your system arhitecture.
+You need to have linux. (At least for the moment)
+
+To use the app use:  
+`python3.3 Downloader.py [youtube_url]`
+
+The process will follow these steps:
+- download playlist metadata
+- download the playlist
+- convert files to mp3 format
+
+Feel free to improve and enjoy.
