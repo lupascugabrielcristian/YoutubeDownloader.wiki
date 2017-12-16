@@ -6,6 +6,8 @@ You need to have installed pyhton3.3. Might work with python3.*
 You need to have ffmpeg library for your system arhitecture.   
 You need to have linux. (At least for the moment)   
 
+To update youtube_dl library, replace this folder with the same folder from Youtube_dl github [repository](https://github.com/rg3/youtube-dl/).
+
 To use the app use:  
 `python3.3 Downloader.py [youtube_url]`
 
