@@ -15,5 +15,6 @@ The process will follow these steps:
 - download playlist metadata
 - download the playlist
 - convert files to mp3 format
+- removes original, not converted files
 
 Feel free to improve and enjoy.
