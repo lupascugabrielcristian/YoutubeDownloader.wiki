@@ -21,7 +21,10 @@ The process will follow these steps:
 - removes original, not converted files
 
 ### Program arguments
---search=SearchKey Selects only the songs that contains one of the given strings. Eg: --search=key, --search='key1 key2'
+--search=SearchKey Selects only the songs that contains one of the given strings.   
+Examples:   
+`python3.3 Downloader.py [youtube_url] --search=key`   
+`python3.3 Downloader.py [youtube_url] --search='key1 key2'`
 
 --min Adds a minimum index. No songs with the playlist index smaller than this will be downloaded. The default is 0(Obviously). This index is included.
 
