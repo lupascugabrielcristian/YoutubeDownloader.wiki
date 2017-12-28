@@ -17,4 +17,7 @@ The process will follow these steps:
 - convert files to mp3 format
 - removes original, not converted files
 
+### Program arguments
+--search=SearchKey Selects only the songs that contains one of the given strings. Eg: --search=key, --search='key1 key2'
+
 Feel free to improve and enjoy.
