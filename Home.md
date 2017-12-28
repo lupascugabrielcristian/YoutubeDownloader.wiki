@@ -20,4 +20,8 @@ The process will follow these steps:
 ### Program arguments
 --search=SearchKey Selects only the songs that contains one of the given strings. Eg: --search=key, --search='key1 key2'
 
+--min Adds a minimum index. No songs with the playlist index smaller than this will be downloaded. The default is 0(Obviously). This index is included.
+
+--max Adds a maximum index. No songs with the playlist index grater than this will be downloaded. The default is 999. This index is included.
+
 Feel free to improve and enjoy.
