@@ -15,7 +15,8 @@ To run the app use:
 
 The process will follow these steps:
 - download playlist metadata
-- download the playlist
+- apply filters given in the program arguments (see section below)
+- download the playlist items
 - convert files to mp3 format
 - removes original, not converted files
 
