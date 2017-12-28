@@ -8,7 +8,7 @@ You need to have linux. (At least for the moment)
 
 To update youtube_dl library, replace this folder with the same folder from Youtube_dl github [repository](https://github.com/rg3/youtube-dl/).
 
-To use the app use:  
+To run the app use:  
 `python3.3 Downloader.py [youtube_url]`
 
 The process will follow these steps:
