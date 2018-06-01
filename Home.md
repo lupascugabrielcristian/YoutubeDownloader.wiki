@@ -29,5 +29,8 @@ Examples:
 --min Adds a minimum index. No songs with the playlist index smaller than this will be downloaded. The default is 0(Obviously). This index is included.
 
 --max Adds a maximum index. No songs with the playlist index grater than this will be downloaded. The default is 999. This index is included.
+Examples:   
+`python3.3 Downloader.py [youtube_url] --min=90`   
+`python3.3 Downloader.py [youtube_url] --min=90 --max=100`
 
 Feel free to improve and enjoy.
